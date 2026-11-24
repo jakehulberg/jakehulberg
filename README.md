@@ -7,7 +7,7 @@ I’m a systems administrator turned developer advocate who builds secure, produ
 I turn real implementation work, production patterns, and lessons from the field into [YouTube videos](https://youtube.com/@jakestechjourney) and [hands-on labs](https://jakestechlabs.com).
 
 ## 🎥 YouTube: [@jakestechjourney](https://youtube.com/@jakestechjourney)
-**38K+ followers** | **300K+ views per month** | 2+ videos per week
+**39K+ followers** | **300K+ views per month** | 2+ videos per week
 
 ## 🧪 Jake’s Tech Labs: [jakestechlabs.com](https://jakestechlabs.com)
 A real IT simulator with cloud-hosted labs covering networking, Kubernetes, Git, cloud infrastructure, and practical troubleshooting.
