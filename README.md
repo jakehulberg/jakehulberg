@@ -7,10 +7,16 @@ I’m a systems administrator turned developer advocate who builds secure, produ
 I turn real implementation work, production patterns, and lessons from the field into [YouTube videos](https://youtube.com/@jakestechjourney) and [hands-on labs](https://jakestechlabs.com).
 
 ## 🎥 YouTube: [@jakestechjourney](https://youtube.com/@jakestechjourney)
-**39K+ followers** | **300K+ views per month** | 2+ videos per week
+**40K+ followers** | **300K+ views per month** | 2+ videos per week
 
 ## 🧪 Jake’s Tech Labs: [jakestechlabs.com](https://jakestechlabs.com)
 A real IT simulator with cloud-hosted labs covering networking, Kubernetes, Git, cloud infrastructure, and practical troubleshooting.
+
+## 🎤 KubeCon + CloudNativeCon North America 2026
+
+**[From Wide Open to Locked Down: Running AI Agents on Kubernetes](https://github.com/jakehulberg/kubecon-2026)**
+
+I showed how to lock down an AI agent pod using gVisor for isolation and Cilium to enforce a default-deny NetworkPolicy. I gave the pod a dedicated ServiceAccount and used a sidecar to authenticate to Infisical with Kubernetes Auth. Agent Vault brokered API requests so the agent never saw the API key.
 
 ## 📌 Featured Projects
 - **[Airlock](https://github.com/jakehulberg/airlock):** A Go web application for claiming isolated Kubernetes agent sandboxes, running time-limited tasks, and streaming their output through an OIDC-protected interface
